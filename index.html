@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Mensaje Especial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Satisfy&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #fef08a;
+        }
+        .handwritten {
+            font-family: 'Satisfy', cursive;
+        }
+        .photo-frame {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+            border: 12px solid white;
+            transition: all 0.3s ease;
+        }
+        .photo-frame:hover {
+            transform: scale(1.02) rotate(0deg);
+            box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.2);
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+
+    <div class="max-w-md w-full text-center space-y-8 fade-in">
+        
+        <!-- Contenedor de la Imagen -->
+        <div class="relative inline-block rotate-1 transition-transform duration-500">
+            <div class="photo-frame rounded-sm overflow-hidden bg-white">
+                <!-- INSTRUCCIÓN: Cuando lo descargues, cambia el src por el nombre de tu archivo (ej: "IMG_2791.heif") -->
+                <img 
+                    src="IMG_2791.heif" 
+                    alt="Foto especial" 
+                    class="w-full h-auto object-cover max-h-[500px] block"
+                    onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=600'"
+                >
+            </div>
+            <!-- Pin decorativo superior -->
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-8 h-8 bg-red-500 rounded-full shadow-md border-2 border-white opacity-90"></div>
+        </div>
+
+        <!-- Mensaje -->
+        <div class="space-y-4 px-4">
+            <h1 class="text-2xl md:text-3xl font-semibold text-yellow-900 leading-tight italic handwritten">
+                "Sé que no es tú favorito, pero el amarillo no es un mal color"
+            </h1>
+            <div class="w-16 h-1 bg-yellow-500 mx-auto rounded-full opacity-40"></div>
+            <p class="text-yellow-800 text-sm font-medium tracking-wide">
+                No solo estoy para estresarte mi vida ❤️
+            </p>
+        </div>
+
+        <!-- Decoración de fondo -->
+        <div class="fixed bottom-0 left-0 w-full overflow-hidden leading-none opacity-30 pointer-events-none">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-full h-24">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C47.43,10.74,118.52,24.22,185.06,29.74,251.6,35.26,292.18,47.16,321.39,56.44Z" fill="#facc15"></path>
+            </svg>
+        </div>
+
+    </div>
+
+</body>
+</html>
